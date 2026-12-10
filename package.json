@@ -1,12 +1,12 @@
 {
-  "dependencies": {
-    "octokit": "latest"
-  },
-  "devDependencies": {
-    "@biomejs/biome": "latest",
-    "@types/node": "latest",
-    "typescript": "latest"
-  },
-  "private": true,
-  "type": "module"
+	"dependencies": {
+		"octokit": "latest"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "latest",
+		"@types/node": "latest",
+		"typescript": "latest"
+	},
+	"private": true,
+	"type": "module"
 }
