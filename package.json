@@ -3,6 +3,7 @@
     "octokit": "latest"
   },
   "devDependencies": {
+    "@biomejs/biome": "latest",
     "@types/node": "latest",
     "typescript": "latest"
   },
